@@ -1,0 +1,15 @@
+.idea/
+.pytest_cache/
+.venv/
+__pycache__/
+*.py[cod]
+
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/agent_updates.json
+
+src/*.egg-info/
+src/**/*.egg-info/
+
+sources.local.yaml

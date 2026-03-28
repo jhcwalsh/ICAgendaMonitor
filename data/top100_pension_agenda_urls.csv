@@ -1,0 +1,101 @@
+ppd_id,plan_name,fy,assets_musd,source_website,agenda_url,status_code,content_type,validated
+9,California PERF,2024,506622976.0,https://www.calpers.ca.gov/page/about/organization/benefits-overview,https://www.calpers.ca.gov/about/board/board-meetings,200,text/html; charset=UTF-8,True
+10,California Teachers,2024,341017664.0,http://www.calstrs.com/retirement-benefits,http://www.calstrs.com/files/375f97d6e/COMMITTEE+MEETINGS+25-26.pdf,200,application/pdf; charset=utf-8,True
+83,NY State & Local ERS,2024,225972800.0,http://www.osc.state.ny.us/retire/publications/vo1705.php#chapter1,https://www.osc.ny.gov/retirement/publications/life-changes-guide-retirees?redirect=legacy#chapter1,200,text/html; charset=UTF-8,False
+108,Texas Teachers,2024,210543264.0,https://www.trs.texas.gov/Pages/pension_benefits.aspx,https://www.trs.texas.gov/Pages/pension_benefits.aspx,200,text/html,False
+26,Florida RS,2024,198685584.0,https://www.myfrs.com/Resources_Publication.htm,https://www.myfrs.com/InvestmentFundTabs.htm,200,text/html; charset=UTF-8,True
+78,New York State Teachers,2024,145821440.0,https://www.nystrs.org/Benefits,,403,text/html; charset=UTF-8,False
+125,Wisconsin RS,2024,134541216.0,http://etf.wi.gov/members/benefits_wrs.htm,https://etf.wi.gov/about-etf/governing-boards/retirement-boards-meeting-agendas-and-materials,200,text/html; charset=UTF-8,True
+28,Georgia Teachers,2024,106174000.0,https://www.trsga.com/?s=retirement+benefits,https://www.trsga.com/about-us/board-of-trustees/board-meetings/,200,text/html; charset=UTF-8,True
+115,Virginia RS,2024,105579400.0,http://www.varetire.org/members/benefits/index.asp,,404,text/html; charset=UTF-8,False
+85,Ohio PERS,2024,105447408.0,https://www.opers.org/members/retiring.shtml,https://www.opers.org/about/board/meetings/index.shtml,200,text/html,True
+111,University of California,2024,98764296.0,http://www.ucop.edu/financial-accounting/financial-reports/index.html,,404,text/html; charset=utf-8,False
+88,Ohio Teachers,2024,87901344.0,https://www.strsoh.org/videos/retirement-benefits-presentation-defined-benefit-plan.html,,403,text/html; charset=UTF-8,False
+76,New York City (NY) ERS,2024,86909888.0,https://www.nycers.org/search/site/retirement%20benefit,https://www.nycers.org/post/nycers-board-trustees-procedures-videoconferencing-public-meetings,200,text/html; charset=utf-8,True
+80,North Carolina Teachers and State Employees,2024,86309280.0,https://www.nctreasurer.com/Retirement-and-Savings/Managing-My-Retirement/Pages/Benefits-Handbooks.aspx,,404,text/html; charset=UTF-8,False
+91,Oregon PERS,2024,85099472.0,http://www.oregon.gov/pers/mem/Pages/section/form/index.aspx,,404,text/html; charset=utf-8,False
+43,LA County (CA) ERS,2024,79202224.0,http://www.lacera.com/benefits/benefits.html,,404,text/html; charset=UTF-8,False
+92,Pennsylvania School Employees,2024,76492992.0,http://www.psers.state.pa.us/publications/active/activehandbook.htm,,,,False
+77,New York City (NY)Teachers,2024,74488392.0,https://www.nystrs.org/Retirement-Planning,,403,text/html; charset=UTF-8,False
+53,Michigan Public Schools,2024,72507568.0,"http://www.michigan.gov/orsschools/0,1607,7-206-36450---,00.html",,403,text/html,False
+34,Illinois Teachers,2024,71424712.0,https://www.trsil.org/members/tier-i,https://www.trsil.org/trustees/board-of-trustees-meeting,200,text/html; charset=UTF-8,True
+119,Washington PERS Plan 2/3,2024,67022800.0,https://www.drs.wa.gov/wp-content/uploads/2019/07/pers2hbk.pdf,,404,text/html,False
+32,Illinois Municipal,2024,55786516.0,https://www.imrf.org/en/members/tier-2-slep-plan/retirement-benefits,https://www.imrf.org/en/publications-and-archive/prior-year-board-meetings/2021,200,text/html; charset=utf-8,True
+110,TN State and Teachers,2024,54077912.0,https://treasury.tn.gov/Retirement/Retire-Ready-Tennessee/for-Retirees,https://treasury.tn.gov/Retirement/Boards-and-Governance/Board-Meetings/tcrs-investment-committee-meeting-23,200,text/html; charset=utf-8,True
+6,Arizona SRS,2024,53359504.0,https://www.azasrs.gov/content/members,,403,text/html; charset=UTF-8,False
+150,New York City (NY) Police,2024,52852672.0,http://www.nyc.gov/html/nycppf/html/home/home.shtml,https://www.nyc.gov/html/nycppf/html/home/home.shtml,200,text/html; charset=utf-8,False
+64,Missouri Teachers,2024,52048360.0,https://www.psrs-peers.org/PSRS,https://www.psrs-peers.org/About-Us/News/2025/06/12/june-board-of-trustees-meeting-summary,200,text/html; charset=utf-8,True
+104,Texas County & District,2024,50530204.0,https://www.tcdrs.org/Members/YourPlanAndBenefits/Pages/YourPlanBenefits.aspx,https://www.tcdrs.org/Members/YourPlanAndBenefits/Pages/YourPlanBenefits.aspx,200,text/html,False
+69,Nevada Regular Employees,2024,49532964.0,http://www.nvpers.org/public/publications/beneProgs.jsp,https://medboard.nv.gov/,200,text/html; charset=utf-8,True
+38,Iowa PERS,2024,43661124.0,https://www.ipers.org/members,https://ipers.org/about/governance/investment-board/investment-board-agendas-materials-minutes,200,text/html; charset=UTF-8,True
+107,Texas Municipal,2024,43406528.0,http://www.tmrs.org/member_benefits.php,,,,False
+84,NY State & Local Police & Fire,2024,41394896.0,http://www.osc.state.ny.us/retire/publications/index.php#summarypfrs,https://www.osc.ny.gov/retirement/publications?redirect=legacy#summarypfrs,200,text/html; charset=UTF-8,False
+49,Maryland Teachers,2024,41120488.0,http://www.sra.maryland.gov/Participants/Members/Downloads/BenefitHandbooks.aspx,https://sra.maryland.gov/board-trustees-meeting-minutes,200,text/html; charset=utf-8,True
+51,Massachusetts Teachers,2024,40422540.0,https://mtrs.state.ma.us/service/plan-summary/,,,,False
+112,Utah Noncontributory,2024,38703064.0,https://www.urs.org/documents/byfilename/%7CPublic%20Web%20Documents%7CURS%7CDB%7CHighlights%7CNoncontributory%7C%7Capplication%7Cpdf/,https://www.urs.org/documents/byfilename/%7CPublic%20Web%20Documents%7CURS%7CDB%7CHighlights%7CNoncontributory%7C%7Capplication%7Cpdf/,200,application/pdf,False
+93,Pennsylvania State ERS,2024,38657524.0,https://sers.pa.gov/DefinedBenefitPlan-RetiredMembers.html,https://sers.pa.gov/Investments.html,200,text/html,True
+100,South Carolina RS,2024,37919492.0,https://www.peba.sc.gov/scrs,https://www.peba.sc.gov/peba-board,200,text/html; charset=UTF-8,True
+50,Massachusetts SRS,2024,37901856.0,https://www.mass.gov/retirement-information-for-retirees-and-survivors-msrb,,403,text/html,False
+71,New Jersey PERS,2024,37740652.0,https://www.state.nj.us/treasury/pensions/retirement.shtml,https://www.nj.gov/bpu/pdf/publicnotice/Notice%20Agenda%20and%20Quarterly%20Meeting%20dates-2026-SL.pdf,200,application/pdf,True
+105,Texas ERS,2024,37479052.0,http://www.ers.state.tx.us/Employees/New-Employee/Overview/,https://www.ers.texas.gov/About-ERS/ERS-Board-of-Trustees/Board-Materials,200,text/html; charset=utf-8,True
+98,San Francisco (CA) ERS,2024,35417664.0,https://mysfers.org/retired-members/miscellaneous-safety-members/retirement-benefits/,,404,text/html; charset=UTF-8,False
+14,Colorado School,2024,35299760.0,https://www.copera.org/members/built-in-benefits,,404,text/html; charset=utf-8,False
+72,New Jersey Police & Fire,2024,34856332.0,https://www.state.nj.us/treasury/pensions/retirement.shtml,https://www.nj.gov/bpu/pdf/publicnotice/Notice%20Agenda%20and%20Quarterly%20Meeting%20dates-2026-SL.pdf,200,application/pdf,True
+79,North Carolina Local Government,2024,33620168.0,https://www.nctreasurer.com/Retirement-and-Savings/Managing-My-Retirement/Pages/Benefits-Handbooks.aspx,,404,text/html; charset=UTF-8,False
+59,Mississippi PERS,2024,33449844.0,http://www.pers.ms.gov/Content/Pages/Retirement-Plans.aspx,https://www.pers.ms.gov/sites/default/files/Content/Board_Materials/2026/February/Investment%20Committee%20Meeting%20Agenda_February%202026_FINAL.pdf,200,application/pdf,True
+2,Alabama Teachers,2024,32486996.0,https://www.rsa-al.gov/trs/planning-for-retirement/,,,,False
+73,New Jersey Teachers,2024,30316296.0,https://www.state.nj.us/treasury/pensions/retirement.shtml,https://www.nj.gov/bpu/pdf/publicnotice/Notice%20Agenda%20and%20Quarterly%20Meeting%20dates-2026-SL.pdf,200,application/pdf,True
+56,Minnesota GERF,2024,30162004.0,https://www.msrs.state.mn.us/pension-plans,https://www.mnretire.gov:443/board-meeting-calendar,200,text/html; charset=UTF-8,True
+58,Minnesota Teachers,2024,29092480.0,https://minnesotatra.org/members/benefits/,https://minnesotatra.org/about/board/board-meeting/,200,text/html; charset=UTF-8,True
+140,Los Angeles (CA) Fire and Police,2024,28148046.0,https://www.lafpp.com/members,https://www.lafpp.com/board-of-commissioners/meetings,200,text/html; charset=utf-8,True
+39,Kansas PERS,2024,27474446.0,https://www.kpers.org/retiree/benefitdetails.html,,403,text/html; charset=UTF-8,False
+45,Louisiana Teachers,2024,27361442.0,https://www.trsl.org/main/members/your_retirement/what_are_my_benefits,,404,text/html; charset=UTF-8,False
+122,Washington Teachers Plan 2/3,2024,27313912.0,https://www.qsd.wednet.edu/index.php/departments/payroll/retirement/1001-trs-plan-3-handbook/file,,404,text/html; charset=utf-8,False
+17,Connecticut Teachers,2024,26488742.0,http://www.ct.gov/trb/taxonomy/v4_taxonomy.asp?DLN=41319&trbNav=|41319|,https://portal.ct.gov/,200,text/html; charset=utf-8,True
+42,Kentucky Teachers,2024,26108136.0,https://trs.ky.gov/retired-members/plan/,https://trs.ky.gov/administration/board-of-trustees-meeting-notices-and-agendas/,200,text/html; charset=UTF-8,True
+33,Illinois SERS,2024,25303028.0,https://www.srs.illinois.gov/SERS/retireben_sers.htm,https://www.isbinvestment.com/,200,text/html; charset=UTF-8,True
+35,Illinois Universities,2024,24340174.0,http://www.surs.com/benefits,https://surs.org/benefits/,200,text/html; charset=UTF-8,False
+16,Connecticut SERS,2024,23901092.0,http://www.osc.ct.gov/empret/stateretire.htm,https://osc.ct.gov/retirement/sers/,200,text/html; charset=UTF-8,False
+48,Maryland PERS,2024,22699548.0,http://www.sra.maryland.gov/Participants/Members/Downloads/BenefitHandbooks.aspx,https://sra.maryland.gov/board-trustees-meeting-minutes,200,text/html; charset=utf-8,True
+90,Oklahoma Teachers,2024,22471282.0,https://www.ok.gov/TRS/Publications/index.html,,404,text/html; charset=iso-8859-1,False
+8,Arkansas Teachers,2024,22359232.0,https://www.artrs.gov/plan-summary,https://www.artrs.gov/plan-summary,200,text/html; charset=utf-8,False
+31,Idaho PERS,2024,22146140.0,http://www.persi.idaho.gov/members/base_plan.cfm,https://www.persi.idaho.gov/docs/board-meetings/2026-February-24-Agenda.pdf,200,application/pdf,True
+117,Washington LEOFF Plan 2,2024,22084204.0,https://www.drs.wa.gov/wp-content/uploads/2019/07/leoff2hbk.pdf,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+149,New York City (NY) Fire,2024,20275240.0,https://www1.nyc.gov/assets/fdny/downloads/pdf/about/fire-pension-fund-cafr.pdf,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+15,Colorado State,2024,19696540.0,https://www.copera.org/members/built-in-benefits,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+139,Los Angeles (CA) ERS,2024,19245060.0,http://www.lacers.org/active/index.html,https://www.lacers.org/sites/main/files/file-attachments/investment_cmte_agenda_20260310_combined.pdf?1772745581,200,application/pdf,True
+87,Ohio School Employees,2024,18373116.0,https://www.ohsers.org/wp-content/uploads/2018/01/Traveling-Your-Path-Member-Benefits-Guide.pdf,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+57,Minnesota State Employees,2024,18138356.0,https://www.msrs.state.mn.us/pension-plans,https://www.mnretire.gov:443/board-meeting-calendar,200,text/html; charset=UTF-8,True
+86,Ohio Police & Fire,2024,17933112.0,https://www.op-f.org/retiredmembers/memberguidebooks,https://www.op-f.org/boardoftrustees/boardmeetings,200,text/html; charset=utf-8,True
+141,Los Angeles (CA) Water and Power,2024,17812698.0,https://retirement.ladwp.com/webcenter/portal/rp/home/rt-retiree/page13?_adf.ctrl-state=aci0d88c4_5&_afrLoop=401311374172551#!,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+97,San Diego County (CA) ERA,2024,17619364.0,http://www.sdcera.org/active_retirement_benefit.htm,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+75,New Mexico Educational,2024,17498210.0,https://www.nmerb.org/handbook.html,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+37,Indiana Teachers,2024,17381848.0,https://www.in.gov/inprs/files/TRFMyChoicePlanMemberHandbook.pdf,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+74,New Mexico PERA,2024,17372002.0,http://www.nmpera.org/for-retirees/forms-kits-handbooks,https://www.nmpera.org/assets/uploads/downloads/board-agendas-and-meeting-minutes/Agenda-November-IC.pdf,200,application/pdf,True
+67,Nebraska Schools,2024,16940206.0,http://npers.ne.gov/SelfService/public/planInformation/school/schoolPlanInfo.jsp,https://npers.ne.gov/SelfService/public/aboutus/investment.jsp,200,text/html;charset=utf-8,True
+27,Georgia ERS,2024,16681931.0,https://www.ers.ga.gov/post/ers-handbook,https://www.ers.ga.gov/sites/main/files/file-attachments/ers_public_agenda_2026-2-19.pdf,200,application/pdf,True
+1,Alabama ERS,2024,16612133.0,https://www.rsa-al.gov/ers/planning-for-retirement/,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+5,Arizona Public Safety,2024,16332450.0,http://www.psprs.com/sys_psprs/cato_ps_main.htm,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+44,Louisiana SERS,2024,15966194.0,https://lasersonline.org/retirees/,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+47,Maine State and Teacher,2024,15809710.0,http://www.mainepers.org/Active%20Members/State_BeneInfo.htm,https://www.mainepers.org/wp-content/uploads/pdfs/Board-Materials/Governance-Manual-Files/2.1-Investment-Policy-Statement-11.13.25.pdf,200,application/pdf,True
+36,Indiana PERF,2024,15642162.0,http://www.in.gov/inprs/publicemployees.htm,https://www.in.gov/inprs/about-us/board-of-trustees/#boardmtgdates,200,text/html; charset=UTF-8,True
+109,TN Political Subdivisions,2024,15491304.0,https://treasury.tn.gov/Retirement/Retire-Ready-Tennessee/for-Retirees,https://treasury.tn.gov/Retirement/Boards-and-Governance/Board-Meetings/tcrs-investment-committee-meeting-23,200,text/html; charset=utf-8,True
+244,San Bernadino County (CA) ERA,2024,15248225.0,,,,,False
+68,Nevada Police Officer and Firefighter,2024,14922592.0,http://www.nvpers.org/public/publications/beneProgs.jsp,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+101,South Dakota RS,2024,14922309.0,http://sdrs.sd.gov/publications.aspx,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+54,Michigan SERS,2024,14565091.0,"http://www.michigan.gov/ors/0,4649,7-144-6183---,00.html",https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+147,Cook County (IL) ERS,2024,13684313.0,http://www.cookcountypension.com/,https://www.cookcountypension.com/about/board-committees/,200,text/html; charset=utf-8,True
+143,Sacramento County (CA) ERS,2024,13309632.0,http://www.retirement.saccounty.net/Pages/default.aspx,https://www.scers.gov/retirement-board-meetings,200,text/html; charset=utf-8,True
+40,Kentucky County,2024,13157486.0,https://kyret.ky.gov/Retirees/Pages/default.aspx,https://www.kyret.ky.gov/About/Meeting-Calendar/Agendas/February%2025%202026%20CERS%20Investment%20Committee%20Meeting%20Notice%20and%20Agenda.pdf,200,application/pdf,True
+52,Michigan Municipal,2024,13028271.0,http://www.mersofmich.com/Retiree/Programs,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+11,Chicago (IL) Teachers,2024,12741783.0,https://www.ctpf.org/member-resources/retired-members/ctpf-retiree-benefits,https://www.ctpf.org/sites/files/2025-12/Regular%20Board%20of%20Trustees%20Meetings%20-%20Dec%2011%202025%20-%20Agenda.pdf,200,application/pdf,True
+70,New Hampshire RS,2024,12289879.0,https://www.nhrs.org/members/benefits,https://www.nhrs.org/about-nhrs/board-of-trustees/meeting-minutes/governance-committee-minutes,200,text/html; charset=utf-8,True
+133,Minnesota Police and Fire,2024,12065232.0,http://www.mnpera.org/index.asp?Type=B_BASIC&SEC={9940C021-2F3F-4C6E-9B19-BD406C532D84},https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+21,Delaware State Employees,2024,11775032.0,http://www.delawarepensions.com/pensionPlans/StateEmp/sep_benefits.shtml,https://open.omb.delaware.gov/information/InvestCommittee/InvestCommMinutes.shtml,200,text/html,True
+89,Oklahoma PERS,2024,11723123.0,http://www.opers.ok.gov/publications,https://www.opers.ok.gov/board-of-trustees/,200,text/html; charset=UTF-8,True
+18,Contra Costa County (CA),2024,11620426.0,http://www.cccera.org/benefit-handbooks,https://www.cccera.gov/board-meeting/investment-committee-meeting-14,200,text/html; charset=utf-8,True
+3,Alaska PERS,2024,11555868.0,http://doa.alaska.gov/drb/resources/booklets.html,https://drb.alaska.gov/events/rhpab.html#meetings,200,text/html,True
+144,San Diego (CA) ERS,2024,11288780.0,https://www.sdcers.org/News/By-Category/Five-Resources-to-Learn-More-About-Your-SDCERS-Ret.aspx,https://www.sdcers.org/board-meeting-agendas,200,text/html; charset=utf-8,True
+7,Arkansas PERS,2024,11044957.0,https://www.apers.org/images/PDFs/Contributory-Handbook.pdf,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+137,Alameda County (CA) ERS,2024,10927075.0,https://www.acera.org/sites/main/files/file-attachments/2018-acera-participating-employers-handbook.pdf?1616462400,https://www.longbeach.gov/cityclerk/meetings/,200,text/html; charset=utf-8,True
+61,Missouri Local,2024,10817417.0,https://www.molagers.org/summary-of-benefits/,https://www.molagers.org/about-us/lagers-board-of-trustees/board-meetings-minutes/,200,text/html; charset=UTF-8,True

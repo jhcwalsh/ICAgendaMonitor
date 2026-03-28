@@ -1,0 +1,12 @@
+sources:
+  - name: "CalPERS (example setup)"
+    listing_url: "https://www.calpers.ca.gov/page/board-governance/board-committees/investment-committee"
+    link_regex: "agenda|meeting materials|investment committee"
+    date_regex: "([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})"
+    max_links: 10
+
+  - name: "Teacher Retirement System (example setup)"
+    listing_url: "https://www.trs.texas.gov/Pages/board_meetings.aspx"
+    link_regex: "agenda|investment"
+    date_regex: "([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})"
+    max_links: 10
